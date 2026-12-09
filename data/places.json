@@ -1,6 +1,6 @@
 {
   "city": "Воронеж",
-  "count": 41,
+  "count": 58,
   "coordinate_note": "Координаты — ориентиры для построения маршрута, а не гарантия точного входа. У новых парков указаны источники описаний и координат; координаты и подходы необходимо перепроверять на местности.",
   "places": [
     {
@@ -705,6 +705,352 @@
       "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/park-pobedyi.html",
       "coordinateSource": "https://vrn.bebeshka.info/voronezh/park-pobedy-64048/",
       "coordinateStatus": "reference_coordinate_needs_field_check"
+    },
+    {
+      "id": "lenin-square-monument",
+      "name": "Памятник В. И. Ленину",
+      "category": "История",
+      "tags": [
+        "history",
+        "architecture",
+        "culture"
+      ],
+      "coordinates": [
+        51.660833,
+        39.2
+      ],
+      "visitMinutes": 5,
+      "description": "Памятник В. И. Ленину на площади Ленина, рядом с театром оперы и балета и Кольцовским сквером.",
+      "fact": "Памятник открыт 7 ноября 1940 года. Он находится в одной из главных общественных точек исторического центра Воронежа.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/",
+      "coordinateSource": "https://www.komandirovka.ru/sights/voronezh/pamyatnik-vi-leninu/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "yesenin-monument",
+      "name": "Памятник Сергею Есенину",
+      "category": "Литература",
+      "tags": [
+        "culture",
+        "literature",
+        "history"
+      ],
+      "coordinates": [
+        51.662639,
+        39.206817
+      ],
+      "visitMinutes": 5,
+      "description": "Бюст Сергея Есенина на Есенинской аллее у пересечения улиц Кардашова и Карла Маркса.",
+      "fact": "Памятник был открыт в 2007 году. Место выбрано рядом с улицей Кардашова, где сформировалась небольшая Есенинская аллея.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-sa-eseninu.html",
+      "coordinateSource": "https://openarium.ru/poi/type/pamjatniki/russia/voronezh/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "pyatnitsky-monument",
+      "name": "Памятник М. Е. Пятницкому",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "music",
+        "history"
+      ],
+      "coordinates": [
+        51.668814,
+        39.206997
+      ],
+      "visitMinutes": 5,
+      "description": "Памятник собирателю русских народных песен Митрофану Пятницкому у Дома офицеров на проспекте Революции.",
+      "fact": "Митрофан Пятницкий — уроженец Воронежской губернии, фольклорист и основатель русского народного хора, носящего его имя. Памятник открыт в 1988 году.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-m-e-pyatniczkomu.html",
+      "coordinateSource": "https://openarium.ru/poi/type/pamjatniki/russia/voronezh/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "nikitin-monument",
+      "name": "Памятник Ивану Никитину на проспекте Революции",
+      "category": "Литература",
+      "tags": [
+        "culture",
+        "literature",
+        "history"
+      ],
+      "coordinates": [
+        51.660733,
+        39.201054
+      ],
+      "visitMinutes": 5,
+      "description": "Памятник поэту Ивану Никитину на проспекте Революции, возле бывшего кинотеатра «Пролетарий».",
+      "fact": "Это один из нескольких памятников Ивану Никитину в Воронеже. Скульптура находится в парадной части проспекта Революции.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-i-s-nikitinu.html",
+      "coordinateSource": "https://www.etovidel.net/sights/pamiatnik-ivanu-nikitinu/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "victory-square-memorial",
+      "name": "Мемориальный комплекс на площади Победы",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "war-history"
+      ],
+      "coordinates": [
+        51.671216,
+        39.21086
+      ],
+      "visitMinutes": 12,
+      "description": "Мемориальный ансамбль в центре Воронежа с обелиском и скульптурной композицией, посвящённый защитникам города.",
+      "fact": "Комплекс торжественно открыли 9 мая 1975 года к 30-летию Победы. Он состоит из нескольких частей, включая высокий обелиск и скульптурную группу.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/memorialnyij-kompleks-na-ploshhadi-pobedyi.html",
+      "coordinateSource": "https://xcourse.me/voronezh/sight/ploschad-pobedy",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "rotunda-memorial",
+      "name": "Ротонда",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "architecture",
+        "war-history",
+        "hidden"
+      ],
+      "coordinates": [
+        51.693611,
+        39.208889
+      ],
+      "visitMinutes": 10,
+      "description": "Сохранившиеся руины здания областной больницы в Транспортном сквере — памятник разрушениям Воронежа во время Великой Отечественной войны.",
+      "fact": "Руины больницы были сохранены как мемориал. Сейчас памятник ограждён; осматривать его следует с доступной общественной территории.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-petru-velikomu.html",
+      "coordinateSource": "https://ru.wikipedia.org/wiki/Ротонда_(памятник,_Воронеж)",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "chizhovsky-bridgehead",
+      "name": "Мемориальный комплекс «Чижовский плацдарм»",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "war-history"
+      ],
+      "coordinates": [
+        51.641003,
+        39.20322
+      ],
+      "visitMinutes": 15,
+      "description": "Мемориальный комплекс на Чижовке, посвящённый защитникам и освободителям Воронежа.",
+      "fact": "Мемориальный комплекс открыли в 1975 году. Это одно из крупных памятных мест, связанных с боями за Воронеж.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/placeofinterest/23651",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "annunciation-cathedral",
+      "name": "Благовещенский кафедральный собор",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.676105,
+        39.210518
+      ],
+      "visitMinutes": 15,
+      "description": "Крупный кафедральный собор в Первомайском саду, рядом с проспектом Революции.",
+      "fact": "Современный собор построен в 1998–2009 годах. Это действующий храм; при посещении необходимо соблюдать правила религиозного объекта.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://sobory.ru/article/?object=03549",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "epiphany-church",
+      "name": "Богоявленский храм",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.662939,
+        39.21295
+      ],
+      "visitMinutes": 10,
+      "description": "Исторический действующий храм на улице 25 Октября в центральной части Воронежа.",
+      "fact": "Храм сложился в XVIII веке; его архитектурный облик включает более поздние перестройки. Это действующий религиозный объект.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://sobory.ru/article/?object=08971",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "pokrovsky-cathedral",
+      "name": "Покровский собор",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.665142,
+        39.213304
+      ],
+      "visitMinutes": 12,
+      "description": "Исторический собор на улице Бехтерева, недалеко от Советской площади.",
+      "fact": "Основной объём собора построен в 1833–1841 годах в стиле классицизма. Храм является действующим.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://sobory.ru/article/?object=00817",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "puppet-theatre-shut",
+      "name": "Воронежский театр кукол «Шут»",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "architecture",
+        "theatre"
+      ],
+      "coordinates": [
+        51.666261,
+        39.205103
+      ],
+      "visitMinutes": 10,
+      "description": "Театр кукол на проспекте Революции, известный постановками для детей и взрослых.",
+      "fact": "История театра начинается в 1925 году. Даже если не планируешь спектакль, здание можно включить в прогулку по проспекту Революции.",
+      "source": "https://vrn.guidebook.ru/voronezh/revolyutsii/shut.html",
+      "coordinateSource": "https://vrn.guidebook.ru/voronezh/revolyutsii/shut.html",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "kramskoy-museum",
+      "name": "Воронежский художественный музей имени И. Н. Крамского",
+      "category": "Музеи",
+      "tags": [
+        "museum",
+        "culture",
+        "art",
+        "architecture"
+      ],
+      "coordinates": [
+        51.673673,
+        39.21072
+      ],
+      "visitMinutes": 35,
+      "description": "Художественный музей в историческом здании на проспекте Революции, 18.",
+      "fact": "Музей создан в 1933 году. В его коллекции представлены произведения искусства разных эпох; перед посещением стоит проверить актуальное расписание.",
+      "source": "https://mkram.ru/ru/",
+      "coordinateSource": "https://www.runcity.org/ru/events/voronezh2013/routes/history/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "regional-history-museum",
+      "name": "Воронежский областной краеведческий музей",
+      "category": "Музеи",
+      "tags": [
+        "museum",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.666626,
+        39.193497
+      ],
+      "visitMinutes": 35,
+      "description": "Основное здание краеведческого музея на улице Плехановской, 29.",
+      "fact": "Экспозиция посвящена истории Воронежского края. У музея есть отдельные филиалы, в том числе «Арсенал» и Дом-музей Дурова; это отдельные точки базы.",
+      "source": "https://museum-vrn.ru/contacts/",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/museum/23602",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "patriots-park",
+      "name": "Парк Патриотов",
+      "category": "Природа",
+      "tags": [
+        "nature",
+        "history",
+        "memorial",
+        "war-history"
+      ],
+      "coordinates": [
+        51.659227,
+        39.247637
+      ],
+      "visitMinutes": 25,
+      "description": "Парковая территория на левом берегу, связанная с военной историей города; рядом находится музей-диорама.",
+      "fact": "В парке размещены мемориальные и военно-исторические объекты. Для отдельного посещения музейной экспозиции нужно уточнять часы работы.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/",
+      "coordinateSource": "https://www.etovidel.net/sights/park-patriotov/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "botanical-garden",
+      "name": "Ботанический сад имени Б. М. Козо-Полянского",
+      "category": "Природа",
+      "tags": [
+        "nature",
+        "science",
+        "quiet",
+        "hidden"
+      ],
+      "coordinates": [
+        51.711916,
+        39.201814
+      ],
+      "visitMinutes": 60,
+      "description": "Ботанический сад ВГУ с коллекциями растений, дендрарием и экотропами на севере Воронежа.",
+      "fact": "Сад основан в 1937 году и имеет статус особо охраняемой природной территории регионального значения. Посещение проводится по записи — перед поездкой обязательно уточни условия входа.",
+      "source": "https://bsvrn.ru/o-sade",
+      "coordinateSource": "https://yandex.com/maps/?text=Olimpiyskiy%20bulvar%2012%20Voronezh",
+      "coordinateStatus": "entrance_reference_needs_field_check"
+    },
+    {
+      "id": "opera-ballet-theatre",
+      "name": "Воронежский театр оперы и балета",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "theatre",
+        "architecture"
+      ],
+      "coordinates": [
+        51.6616,
+        39.198746
+      ],
+      "visitMinutes": 10,
+      "description": "Театр на площади Ленина — заметная культурная и архитектурная точка центральной части города.",
+      "fact": "Театр находится по адресу площадь Ленина, 7. Его можно осмотреть снаружи или включить в прогулку по центральной площади.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://archi.ru/projects/russia/20482/proekt-rekonstrukcii-voronezhskogo-gosudarstvennogo-teatra-opery-i-baleta",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "koltsov-drama-theatre",
+      "name": "Воронежский театр драмы имени А. Кольцова",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "theatre",
+        "architecture",
+        "history"
+      ],
+      "coordinates": [
+        51.663686,
+        39.204734
+      ],
+      "visitMinutes": 10,
+      "description": "Исторический драматический театр на проспекте Революции, 55.",
+      "fact": "Театр ведёт историю с конца XVIII века. Внутри действует музей театра, который можно посетить перед спектаклем или в антракте.",
+      "source": "https://voronezhdrama.ru/scenaplowadki/muzej_teatra/",
+      "coordinateSource": "https://xn--n1alf.xn--24-6kci4amthgkj1f.xn--80asehdb/",
+      "coordinateStatus": "needs_on_site_check"
     }
   ]
 }
