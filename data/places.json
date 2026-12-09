@@ -1,6 +1,6 @@
 {
   "city": "Воронеж",
-  "count": 58,
+  "count": 72,
   "coordinate_note": "Координаты — ориентиры для построения маршрута, а не гарантия точного входа. У новых парков указаны источники описаний и координат; координаты и подходы необходимо перепроверять на местности.",
   "places": [
     {
@@ -1050,6 +1050,291 @@
       "fact": "Театр ведёт историю с конца XVIII века. Внутри действует музей театра, который можно посетить перед спектаклем или в антракте.",
       "source": "https://voronezhdrama.ru/scenaplowadki/muzej_teatra/",
       "coordinateSource": "https://xn--n1alf.xn--24-6kci4amthgkj1f.xn--80asehdb/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "kitten-lizyukova",
+      "name": "Памятник «Котёнок с улицы Лизюкова»",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "city-symbol",
+        "hidden"
+      ],
+      "coordinates": [
+        51.706903,
+        39.172223
+      ],
+      "visitMinutes": 8,
+      "description": "Скульптурная композиция с котёнком Василием и вороной в сквере Мирный на улице Генерала Лизюкова.",
+      "fact": "Памятник открыт 5 декабря 2003 года. Образ котёнка придумал воронежский писатель Виталий Злотников; это одна из самых узнаваемых городских скульптур.",
+      "source": "https://visit-voronezh.ru/serdcze-rossii/regionyi-uchastniki-proekta-serdcze-rossii/top-10-mest-dlya-poseshheniya/pamyatnik-kotenku-s-uliczyi-lizyukova.html",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/placeofinterest/23597",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "vysotsky-monument",
+      "name": "Памятник Владимиру Высоцкому",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "music",
+        "hidden"
+      ],
+      "coordinates": [
+        51.666722,
+        39.201972
+      ],
+      "visitMinutes": 5,
+      "description": "Памятник Владимиру Высоцкому на пешеходном участке улицы Карла Маркса.",
+      "fact": "Памятник открыт в 2009 году. Высоцкий не был связан с Воронежем напрямую, поэтому это скорее городская культурная точка, чем биографический адрес.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/",
+      "coordinateSource": "https://xcourse.me/voronezh/sight/pamjatnik-vysotskomu",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "resurrection-church",
+      "name": "Воскресенская церковь",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.661847,
+        39.208976
+      ],
+      "visitMinutes": 10,
+      "description": "Историческая церковь в стиле барокко на улице Орджоникидзе, недалеко от Каменного моста.",
+      "fact": "Каменное здание церкви построено в XVIII веке. Это действующий храм; осмотр внутри зависит от расписания и правил прихода.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://sobory.ru/article/?object=00824",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "vedensky-church",
+      "name": "Введенский храм",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture"
+      ],
+      "coordinates": [
+        51.675816,
+        39.219056
+      ],
+      "visitMinutes": 12,
+      "description": "Исторический храм в стиле барокко на улице Освобождения Труда, 20.",
+      "fact": "Каменная церковь строилась в 1770–1780 годах. Это действующий религиозный объект; перед посещением стоит уточнить расписание.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/vvedenskij-xram-goroda-voronezha.html",
+      "coordinateSource": "https://online-hram.ru/temples/cerkov_vvedeniya_presvyatoy_bogorodicy_vo_hram_v_voronezhe/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "voronezh-1-station",
+      "name": "Железнодорожный вокзал Воронеж-1",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "transport"
+      ],
+      "coordinates": [
+        51.67972,
+        39.20361
+      ],
+      "visitMinutes": 10,
+      "description": "Главный железнодорожный вокзал города на площади Генерала Черняховского.",
+      "fact": "Железнодорожное сообщение с Воронежем появилось в 1868 году, а первый вокзал открылся в 1869 году. Нынешнее здание построено после войны.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://en.wikipedia.org/wiki/Voronezh-1_railway_station",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "chernyakhovsky-monument",
+      "name": "Памятник генералу И. Д. Черняховскому",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "war-history"
+      ],
+      "coordinates": [
+        51.6787,
+        39.20686
+      ],
+      "visitMinutes": 7,
+      "description": "Памятник генералу армии Ивану Черняховскому на привокзальной площади, названной его именем.",
+      "fact": "Памятник установили в Воронеже 9 мая 1993 года. До этого он около сорока лет находился в центре Вильнюса.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-generalu-id-chernyaxovskomu.html",
+      "coordinateSource": "https://mapcarta.com/N835457263",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "t34-monument",
+      "name": "Памятник танку Т-34",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "war-history",
+        "industrial"
+      ],
+      "coordinates": [
+        51.64667,
+        39.12361
+      ],
+      "visitMinutes": 7,
+      "description": "Танк Т-34 на постаменте на проспекте Патриотов, у въезда в город со стороны юго-запада.",
+      "fact": "Памятник открыт в 1979 году в память о танкистах, защищавших Воронеж. Он связан с историей Воронежского фронта и обороны города.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-tank-t-34.html",
+      "coordinateSource": "https://ru-sights.ru/voronezhskaya-oblast/gorodskoy-okrug-voronezh/pamyatnik-t-34/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "glory-monument",
+      "name": "Памятник Славы",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "war-history"
+      ],
+      "coordinates": [
+        51.7035408,
+        39.1824553
+      ],
+      "visitMinutes": 12,
+      "description": "Мемориальный комплекс на пересечении Московского проспекта и улицы Хользунова в северной части города.",
+      "fact": "Мемориал открыт в 1967 году на месте братской могилы советских воинов, погибших в боях за Воронеж в 1942–1943 годах.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-slavyi.html",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/placeofinterest/23601",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "tulinov-house",
+      "name": "Дом Тулиновых",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "hidden"
+      ],
+      "coordinates": [
+        51.669947,
+        39.207875
+      ],
+      "visitMinutes": 7,
+      "description": "Исторический особняк в стиле ампир на проспекте Революции, 30.",
+      "fact": "Дом Тулиновых — памятник архитектуры, связанный с историей одной из известных воронежских семей. Осматривать здание следует с улицы.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/placeofinterest/23622",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "glinki-park",
+      "name": "Парк имени К. Д. Глинки",
+      "category": "Природа",
+      "tags": [
+        "nature",
+        "quiet",
+        "history",
+        "hidden"
+      ],
+      "coordinates": [
+        51.710833,
+        39.228056
+      ],
+      "visitMinutes": 25,
+      "description": "Зелёная территория перед главным зданием Воронежского государственного аграрного университета.",
+      "fact": "Парк расположен у аграрного университета и имеет статус памятника природы местного значения. Это отдельная зелёная зона северо-восточной части города.",
+      "source": "https://ru.wikipedia.org/wiki/Парк_имени_К._Д._Глинки",
+      "coordinateSource": "https://xn--n1alf.xn--24-6kci4amthgkj1f.xn--80asehdb/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "diorama-museum",
+      "name": "Музей-диорама",
+      "category": "Музеи",
+      "tags": [
+        "museum",
+        "history",
+        "war-history",
+        "culture"
+      ],
+      "coordinates": [
+        51.6592616,
+        39.2476936
+      ],
+      "visitMinutes": 35,
+      "description": "Центр военно-патриотического воспитания на Ленинском проспекте, 94, с экспозицией по военной истории.",
+      "fact": "Музей открылся в 2000 году. Экскурсии проводятся по предварительной записи; перед визитом нужно проверить режим работы.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/muzej-diorama.html",
+      "coordinateSource": "https://www.tourister.ru/world/europe/russia/city/voronezh/museum/33930",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "pushkin-monument",
+      "name": "Памятник А. С. Пушкину",
+      "category": "Литература",
+      "tags": [
+        "culture",
+        "literature",
+        "history"
+      ],
+      "coordinates": [
+        51.6618,
+        39.19939
+      ],
+      "visitMinutes": 5,
+      "description": "Памятник Александру Пушкину в небольшом сквере возле Воронежского театра оперы и балета.",
+      "fact": "Памятник открыт 6 июня 1999 года. Сквер у театра стал местом встреч и проведения ежегодных Пушкинских чтений.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-as-pushkinu.html",
+      "coordinateSource": "https://ru-sights.ru/voronezhskaya-oblast/gorodskoy-okrug-voronezh/pamyatnik-pushkinu/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "mordasova-apartment-museum",
+      "name": "Музей-квартира М. Н. Мордасовой",
+      "category": "Музеи",
+      "tags": [
+        "museum",
+        "culture",
+        "music",
+        "history"
+      ],
+      "coordinates": [
+        51.662482,
+        39.201522
+      ],
+      "visitMinutes": 30,
+      "description": "Мемориальная квартира певицы Марии Мордасовой в жилом доме на площади Ленина, 9.",
+      "fact": "Мария Мордасова прожила в этой квартире с 1958 года до конца жизни. Посещение проводится по предварительной заявке; проверь актуальные условия.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/muzej-kvartira-mn-mordasovoj.html",
+      "coordinateSource": "https://www.komandirovka.ru/sights/voronezh/muzey-kvartira-mn-mordasovoy/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "il2-monument",
+      "name": "Памятник штурмовику Ил-2",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "aviation",
+        "industrial"
+      ],
+      "coordinates": [
+        51.636603,
+        39.247394
+      ],
+      "visitMinutes": 7,
+      "description": "Самолёт Ил-2 на постаменте на улице Героев Стратосферы возле Воронежского авиационного завода.",
+      "fact": "Серийное производство Ил-2 началось в Воронеже в 1940 году. Восстановленный самолёт установили в 1979 году в память о труде работников авиазавода.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-shturmoviku-il-2.html",
+      "coordinateSource": "https://commons.wikimedia.org/wiki/Category:Ilyushin_Il-2_in_Voronezh",
       "coordinateStatus": "needs_on_site_check"
     }
   ]
