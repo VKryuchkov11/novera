@@ -1,6 +1,6 @@
 {
   "city": "Воронеж",
-  "count": 72,
+  "count": 80,
   "coordinate_note": "Координаты — ориентиры для построения маршрута, а не гарантия точного входа. У новых парков указаны источники описаний и координат; координаты и подходы необходимо перепроверять на местности.",
   "places": [
     {
@@ -1335,6 +1335,169 @@
       "fact": "Серийное производство Ил-2 началось в Воронеже в 1940 году. Восстановленный самолёт установили в 1979 году в память о труде работников авиазавода.",
       "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-shturmoviku-il-2.html",
       "coordinateSource": "https://commons.wikimedia.org/wiki/Category:Ilyushin_Il-2_in_Voronezh",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "goto-predestination",
+      "name": "Корабль-музей «Гото Предестинация»",
+      "category": "Музеи",
+      "tags": [
+        "museum",
+        "history",
+        "naval-history",
+        "culture"
+      ],
+      "coordinates": [
+        51.657769,
+        39.21572
+      ],
+      "visitMinutes": 40,
+      "description": "Действующая историческая копия парусного линейного корабля на Адмиралтейской площади. На борту работает музей.",
+      "fact": "Оригинальный корабль был заложен на воронежской верфи в 1698 году при Петре I. Современная копия построена в 2011–2014 годах; режим работы зависит от сезона.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/korabl-muzej-goto-predestinacziya.html",
+      "coordinateSource": "https://www.etovidel.net/sights/goto-predestinaciia/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "uspensky-admiralty-church",
+      "name": "Успенский Адмиралтейский храм",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "history",
+        "culture",
+        "waterfront"
+      ],
+      "coordinates": [
+        51.65658,
+        39.21437
+      ],
+      "visitMinutes": 12,
+      "description": "Исторический храм на улице Софьи Перовской, рядом с Адмиралтейской площадью и местом основания воронежского флота.",
+      "fact": "Храм известен с конца XVI века и связан с историей Воронежского адмиралтейства. Это действующий религиозный объект; соблюдай правила посещения.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://mapcarta.com/W49068604",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "pervomaisky-garden",
+      "name": "Первомайский сад",
+      "category": "Природа",
+      "tags": [
+        "nature",
+        "quiet",
+        "architecture",
+        "history"
+      ],
+      "coordinates": [
+        51.670592,
+        39.211063
+      ],
+      "visitMinutes": 15,
+      "description": "Исторический городской сад рядом с Благовещенским кафедральным собором и проспектом Революции.",
+      "fact": "Сад формирует единый прогулочный ансамбль с Благовещенским собором и памятными объектами центра. Координата указывает на ориентир внутри сада, а не на конкретный вход.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://www.komandirovka.ru/sights/voronezh/pervomayskiy-sad/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "voronezh-circus",
+      "name": "Воронежский государственный цирк",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "architecture",
+        "entertainment"
+      ],
+      "coordinates": [
+        51.65583,
+        39.18528
+      ],
+      "visitMinutes": 10,
+      "description": "Здание государственного цирка на улице 20-летия Октября, 121.",
+      "fact": "Цирк — заметная культурная площадка города. Перед посещением стоит проверить актуальный статус здания и расписание: на официальном сайте публикуется информация о реконструкции.",
+      "source": "https://www.circus-voronezh.ru/",
+      "coordinateSource": "https://ru-sights.ru/voronezhskaya-oblast/gorodskoy-okrug-voronezh/voronezhskiy-tsirk/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "mitrofan-monument",
+      "name": "Памятник святителю Митрофану",
+      "category": "Культура",
+      "tags": [
+        "culture",
+        "history",
+        "religion"
+      ],
+      "coordinates": [
+        51.676114,
+        39.2106
+      ],
+      "visitMinutes": 5,
+      "description": "Скульптурная композиция у Благовещенского кафедрального собора в Первомайском саду.",
+      "fact": "Памятник открыт 24 мая 2003 года. Святитель Митрофан был первым епископом Воронежским и одной из важных фигур ранней истории города.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/pamyatniki-i-skulpturyi/pamyatnik-svyatitelyu-mitrofanu.html",
+      "coordinateSource": "https://www.etovidel.net/sights/pamiatnik-sviatitelu-mitrofanu/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "vsu-main-building",
+      "name": "Главный корпус Воронежского государственного университета",
+      "category": "Архитектура",
+      "tags": [
+        "architecture",
+        "education",
+        "history"
+      ],
+      "coordinates": [
+        51.65589,
+        39.20609
+      ],
+      "visitMinutes": 8,
+      "description": "Главный корпус ВГУ на Университетской площади — один из заметных ориентиров университетской части исторического центра.",
+      "fact": "Воронежский государственный университет основан в 1918 году. Корпус находится на Университетской площади, 1; доступ внутрь зависит от правил университета.",
+      "source": "https://www.vsu.ru/ru/university/contacts/buildings.html",
+      "coordinateSource": "https://commons.wikimedia.org/wiki/Category:Voronezh_State_University",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "university-square",
+      "name": "Университетская площадь",
+      "category": "История",
+      "tags": [
+        "history",
+        "architecture",
+        "hidden"
+      ],
+      "coordinates": [
+        51.657283,
+        39.205363
+      ],
+      "visitMinutes": 8,
+      "description": "Старинная площадь у главного корпуса ВГУ, связанная с историей Воронежской крепости.",
+      "fact": "Университетская площадь считается одним из старейших исторических пространств города. Здесь находилась территория у стен деревянной крепости, основанной в XVI веке.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://yandex.com/maps/193/voronezh/geo/universitetskaya_ploshchad/1520632744/",
+      "coordinateStatus": "needs_on_site_check"
+    },
+    {
+      "id": "chernobyl-chapel",
+      "name": "Часовня памяти жертв Чернобыльской катастрофы",
+      "category": "История",
+      "tags": [
+        "history",
+        "memorial",
+        "culture"
+      ],
+      "coordinates": [
+        51.675438,
+        39.210538
+      ],
+      "visitMinutes": 5,
+      "description": "Небольшая часовня у Благовещенского кафедрального собора на проспекте Революции.",
+      "fact": "Часовня посвящена памяти жертв Чернобыльской катастрофы. Точка расположена рядом с Первомайским садом и может стать частью прогулки по этому ансамблю.",
+      "source": "https://visit-voronezh.ru/guide/chto-posetit/",
+      "coordinateSource": "https://sobory.ru/article/?object=58357",
       "coordinateStatus": "needs_on_site_check"
     }
   ]
